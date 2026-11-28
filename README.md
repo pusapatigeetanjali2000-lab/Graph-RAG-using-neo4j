@@ -1,7 +1,8 @@
 # Graph-RAG-using-neo4j
 Graph rag using Neo4j
 
-
+Check the link below
+https://console.neo4j.io/projects/adcbfde2-59ec-4f10-abcb-bd1165073e17/studio/query
 # Complete GraphRAG Flow
 Movie Documents
       ↓
